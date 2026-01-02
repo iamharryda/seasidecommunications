@@ -1,7 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import WaveBackground from '../common/waveBackground';
+
 import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import WaveBackground from '../common/waveBackground';
 
 
 
