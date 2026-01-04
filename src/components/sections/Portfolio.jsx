@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 import PortfolioItem from '../cards/PortfolioItem';
-import AnimatedSection from '../common/animatedSection';
+import AnimatedSection from '../common/AnimatedSection';
 
 const Portfolio = () => {
   const portfolioItems = Array.from({ length: 12 }, (_, i) => ({

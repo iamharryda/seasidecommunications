@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import ServiceCard from '../cards/ServiceCard';
 
-import AnimatedSection from '../common/animatedSection';
+import AnimatedSection from '../common/AnimatedSection';
 import { servicesData } from '../../data/ServicesData';
 
 const Services = () => {
@@ -18,6 +18,15 @@ const Services = () => {
         >
           <h2>OUR SERVICES</h2>
           <div className="section-divider" />
+        </motion.div>
+        <motion.div
+          className="section-header"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
+          <h2>Consultancy</h2>
         </motion.div>
         <div className="services-grid">
           {servicesData.map((service, index) => (

@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import AnimatedSection from '../common/animatedSection';
+import AnimatedSection from '../common/AnimatedSection';
 
 
 const Clients = () => {
